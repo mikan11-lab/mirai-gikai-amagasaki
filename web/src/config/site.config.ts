@@ -17,13 +17,13 @@ export const siteConfig = {
    * 独自のサービス名を使う場合はこの形式に限りません。
    * @see FORK_GUIDELINES.md 1. サービス名称
    */
-  siteName: "みらい議会＠サンプル市",
+  siteName: "みらい議会＠尼崎市",
   siteDescription:
-    "サンプル市議会で今どんな議案が検討されているか、わかりやすく伝えるプラットフォームです",
+    "尼崎市議会で今どんな議案が検討されているか、わかりやすく伝えるプラットフォームです",
   /** 自治体名（例: "サンプル市" / "サンプル県" / "サンプル町"） */
-  cityName: "サンプル市",
+  cityName: "尼崎市",
   /** 議会名（例: "サンプル市議会" / "サンプル県議会"） */
-  councilName: "サンプル市議会",
+  councilName: "尼崎市議会",
   /**
    * 住民の呼称（例: "市民" / "県民" / "区民" / "町民"）
    * UI テキストや AI プロンプトから参照します。
@@ -48,20 +48,21 @@ export const siteConfig = {
   /** 行政の呼称（県政・市政・区政・町政・村政）。テーマ・分類ラベルに使用 */
   governmentTerm: "市政",
   /** 定例会の通常開催月（市区町村は [3, 6, 9, 12]、都道府県は [2, 6, 9, 12] 等） */
-  regularSessionMonths: [3, 6, 9, 12] as readonly number[],
+  regularSessionMonths: [2, 6, 9, 12] as readonly number[],
   keywords: [
-    "みらい議会＠サンプル市",
+    "みらい議会＠尼崎市",
     "議案",
-    "サンプル市",
+    "尼崎市",
     "市議会",
     "地方政治",
     "政策",
     "解説",
   ],
-  councilBaseUrl: "https://www.example.lg.jp/",
+  councilBaseUrl: "https://www.city.amagasaki.hyogo.jp/gikai/",
   /** 議案・議決結果の一覧ページ */
-  councilBillsDetailUrl: "https://www.example.lg.jp/gikai/giketsu/",
-  twitterHashtag: "みらい議会サンプル市", // # なし
+  councilBillsDetailUrl:
+    "https://www.city.amagasaki.hyogo.jp/gikai/1001054/1001061.html",
+  twitterHashtag: "みらい議会尼崎市", // # なし
   /**
    * ★ このサイト自身のソースコード公開先リポジトリ URL
    *
@@ -78,7 +79,8 @@ export const siteConfig = {
    * @see FORK_GUIDELINES.md 6. ソースコード公開先へのリンクの表示
    * @see web/src/config/is-placeholder-url.ts 判定ロジック
    */
-  sourceCodeUrl: "" as string,
+  sourceCodeUrl:
+    "https://github.com/mikan11-lab/mirai-gikai-amagasaki" as string,
   externalLinks: {
     /** ★ 誤り報告フォーム（本家のフォームを流用せず、自前のものを用意すること） */
     report: "",
@@ -146,13 +148,13 @@ export const siteConfig = {
     /** 委員会議事録アーカイブ */
     committeeMinutes: true as boolean,
     /** 首長記者会見アーカイブ */
-    pressConferences: true as boolean,
+    pressConferences: false as boolean,
     /** 議員一覧・各議員ページ（議会内活動の集約＋公式リンク集） */
     members: true as boolean,
     /** 横断検索・テーマから探す */
     search: true as boolean,
     /** AIチャット機能（議案への質問・テキスト選択からの質問）*/
-    aiChat: true as boolean,
+    aiChat: false as boolean,
     /**
      * AIインタビュー機能（議案当事者へのヒアリング）
      *
@@ -188,7 +190,7 @@ export const siteConfig = {
    */
   membersConfig: {
     /** 選挙区（区・選挙区名）の絞り込みを表示するか（政令市・都道府県等は true、全市一括は false） */
-    hasDistricts: true as boolean,
+    hasDistricts: false as boolean,
     /** 議員をまとめた公開 X リスト URL（任意・無料。空文字列なら非表示） */
     xListUrl: "" as string,
     /** 無料 RSS（YouTube / note / 公式ブログ / Bluesky）から取得した議会報告枠を表示するか */
